@@ -1,0 +1,62 @@
+id,text,applies
+q01,Is it a person?,person|place|dish
+q02,"Is it a place (a city, town or valley)?",person|place|dish
+q03,Is it something you eat or drink?,person|place|dish
+q04,Is it connected to cricket?,person
+q05,Is it a scientist or academic?,person
+q06,Is it known for politics or national leadership?,person
+q07,"Is it known for the arts (music, film, poetry or writing)?",person
+q08,Is it a person who is alive today?,person
+q09,Is it a woman?,person
+q10,Is it linked mainly with Punjab?,person|place|dish
+q11,Is it linked mainly with Sindh (including Karachi)?,person|place|dish
+q12,"Is it linked mainly with Khyber Pakhtunkhwa, Balochistan or the northern areas?",person|place|dish
+q13,Is it by the sea (a coast or port)?,place
+q14,Is it a provincial or national capital?,place
+q15,Is it spicy?,dish
+q16,Is it sweet?,dish
+q17,Is it made with or served with rice?,dish
+q18,Is it made with meat?,dish
+q19,Did it exist or was the person born before 1947?,person|place
+q20,Has it won a major international prize or trophy?,person
+q21,Is it well known outside Pakistan?,person|place
+q22,Is it commonly eaten for breakfast?,dish
+q23,Is it fried?,dish
+q24,Is it known for historic or heritage sites?,place
+q25,Is it a sportsperson?,person
+q26,Is it known mainly as a bowler?,person
+q27,Is it known mainly as a batter?,person
+q28,Is it a person younger than 40?,person
+q29,Is it a physicist?,person
+q30,Is it linked with Pakistan's nuclear programme?,person
+q31,Was the person a captain of Pakistan's national cricket team?,person
+q32,Did the person receive the Nishan-e-Imtiaz or Hilal-e-Imtiaz?,person
+q33,Did the person live or work primarily abroad for much of their career?,person
+q34,"Is the person known for social work, philanthropy or human rights advocacy?",person
+q35,Is it a mountain valley or hill station rather than a plains city?,place
+q36,Is it one of Pakistan's three largest cities by population?,place
+q37,Is it an ancient archaeological ruin rather than a modern inhabited city?,place
+q38,Is it located along or very close to the Indus River?,place
+q39,"Is it known for Mughal-era architecture (forts, gardens or mosques)?",place
+q40,Is it a major seaport on the Arabian Sea?,place
+q41,Is it a planned modern city built after 1947?,place
+q42,Is it near the Khyber Pass or the Afghan border?,place
+q43,Is it known as the 'City of Saints' (famous for Sufi shrines)?,place
+q44,"Is it famous for orchards, apples, cherries or dry fruits?",place
+q45,Is it a major industrial or financial hub of Pakistan?,place
+q46,Does it experience regular winter snowfall?,place
+q47,Is it located in the Potohar Plateau or Margalla Hills?,place
+q48,"Is it known for traditional Ajrak, Sindhi embroidery or glass bangles?",place
+q49,Is it a beverage (something you drink rather than eat with a spoon or bread)?,dish
+q50,Is it a slow-cooked stew or curry eaten with naan or roti?,dish
+q51,Is it a popular street-food snack?,dish
+q52,Is it a dessert or mithai?,dish
+q53,Is it made primarily with yogurt or milk?,dish
+q54,"Is it grilled, roasted or cooked over open charcoal/embers?",dish
+q55,Is it made with lentils (daal) and wheat/barley?,dish
+q56,Is it soaked in sugar syrup (chasni)?,dish
+q57,"Is it stuffed with spiced potatoes, peas or minced meat inside pastry?",dish
+q58,Is it served cold or chilled?,dish
+q59,"Is it traditionally garnished with ginger juliennes, green chillies and lemon?",dish
+q60,Is it associated with weddings or festive dawat feasts?,dish
+q61,Is it made with semolina (sooji) or sprouted wheat?,dish
